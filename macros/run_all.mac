@@ -1,0 +1,8 @@
+/run/initialize
+/gun/energy 5 keV
+/run/beamOn 100000
+/gun/energy 15 keV
+/run/beamOn 100000
+/gun/energy 35 keV
+/run/beamOn 100000
+
